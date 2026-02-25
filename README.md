@@ -1,4 +1,4 @@
-# Fortress AI 🛡️
+# Vigil AI
 
 **AI-powered Virtual SOC Analyst** – Automate alert triage, enrich threats, and accelerate incident response.
 
